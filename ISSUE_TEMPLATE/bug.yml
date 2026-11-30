@@ -1,59 +1,59 @@
 name: Bug
-description: Algo no funciona como debería
+description: Something does not behave as it should
 title: "[bug] "
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        Si el problema es «no funciona en mi móvil», di el modelo y la versión
-        exacta. La prioridad de aquí abajo es la que ordena la tarea en el
+        If the problem is "it does not work on my phone", give the exact model
+        and version. The priority below is what orders the task in the
         [Resymbian Roadmap](https://github.com/orgs/resymbian/projects/1).
 
   - type: dropdown
-    id: prioridad
+    id: priority
     attributes:
-      label: Prioridad
-      description: Urgente = rompe el uso diario. Baja = molesto pero se puede vivir con ello.
+      label: Priority
+      description: Urgent = breaks daily use. Low = annoying but liveable.
       options:
-        - Urgente
-        - Alta
-        - Media
-        - Baja
+        - Urgent
+        - High
+        - Medium
+        - Low
     validations:
       required: true
 
   - type: input
-    id: entorno
+    id: environment
     attributes:
-      label: Dónde ocurre
-      description: Modelo de móvil, emulador o build.
+      label: Where it happens
+      description: Phone model, emulator or build.
       placeholder: e.g. Nokia E51 + NotiHelper 1.0.2
     validations:
       required: true
 
   - type: textarea
-    id: pasos
+    id: steps
     attributes:
-      label: Pasos para reproducirlo
+      label: Steps to reproduce
       placeholder: |
-        1. Abrir ...
-        2. Enviar ...
+        1. Open ...
+        2. Send ...
         3. ...
     validations:
       required: true
 
   - type: textarea
-    id: esperado
+    id: expected
     attributes:
-      label: Qué esperabas y qué pasó
+      label: Expected, and what happened instead
     validations:
       required: true
 
   - type: textarea
     id: logs
     attributes:
-      label: Logs o capturas
-      description: Nunca pegues números de teléfono, api_id, api_hash ni claves.
+      label: Logs or screenshots
+      description: Never paste phone numbers, api_id, api_hash or auth keys.
     validations:
       required: false

@@ -1,0 +1,37 @@
+name: Improvement
+description: An idea or a feature that does not exist yet
+title: "[improvement] "
+labels: ["improvement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The priority below is what orders the idea in the
+        [Resymbian Roadmap](https://github.com/orgs/resymbian/projects/1).
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - Urgent
+        - High
+        - Medium
+        - Low
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: What you propose
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it helps on a real Symbian phone
+      description: Daily use, battery, size, E51 RAM...
+    validations:
+      required: false
