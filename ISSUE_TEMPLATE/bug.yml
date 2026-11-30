@@ -1,0 +1,59 @@
+name: Bug
+description: Algo no funciona como debería
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Si el problema es «no funciona en mi móvil», di el modelo y la versión
+        exacta. La prioridad de aquí abajo es la que ordena la tarea en el
+        [Resymbian Roadmap](https://github.com/orgs/resymbian/projects/1).
+
+  - type: dropdown
+    id: prioridad
+    attributes:
+      label: Prioridad
+      description: Urgente = rompe el uso diario. Baja = molesto pero se puede vivir con ello.
+      options:
+        - Urgente
+        - Alta
+        - Media
+        - Baja
+    validations:
+      required: true
+
+  - type: input
+    id: entorno
+    attributes:
+      label: Dónde ocurre
+      description: Modelo de móvil, emulador o build.
+      placeholder: e.g. Nokia E51 + NotiHelper 1.0.2
+    validations:
+      required: true
+
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para reproducirlo
+      placeholder: |
+        1. Abrir ...
+        2. Enviar ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Qué esperabas y qué pasó
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs o capturas
+      description: Nunca pegues números de teléfono, api_id, api_hash ni claves.
+    validations:
+      required: false
