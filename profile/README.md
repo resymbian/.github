@@ -24,4 +24,4 @@ With the Resymbian project, you can use your old Nokia/Ericsson/Panasonic/Samsun
 | [NotiHelper](https://github.com/resymbian/NotiHelper) | Native S60 3rd bridge: loopback socket in, system note and Messaging Inbox entry out. Built and signed in GitHub Actions. |
 | [for-devs](https://github.com/resymbian/for-devs) | Tooling and notes for developing for Symbian without a museum of old PCs. |
 
-## Beta — I'm still learning. [Do you want to join?](https://link.inled.es/telegram)
+## Beta - I'm still learning and the software here is still in early stages. [If you join our Telegram group, you can be notified when the software is ready](https://link.inled.es/telegram)
