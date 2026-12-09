@@ -15,13 +15,6 @@ With the Resymbian project, you can use your old Nokia/Ericsson/Panasonic/Samsun
 - **Essential software for the 202X era, adapted for Symbian**
 - **Privacy and security: preferably no proxies**
 
-## Projects
+Im still learning Symbian (I come from developing the PulsarOS linux distro and infra and im still learning symbian every day)  
 
-| Project | What it is |
-| --- | --- |
-| [Discofi](https://github.com/resymbian/Discofi) | Discord client for J2ME phones (MIDP 2.0 / CLDC 1.0), forked from gtrxAC's client and extended for daily use on the Nokia E51. |
-| [ResyGram](https://github.com/resymbian/ResyGram) | Telegram client for MIDP 2.0 / CLDC 1.1 phones, with attachments, file uploads and background notifications. |
-| [NotiHelper](https://github.com/resymbian/NotiHelper) | Native S60 3rd bridge: loopback socket in, system note and Messaging Inbox entry out. Built and signed in GitHub Actions. |
-| [for-devs](https://github.com/resymbian/for-devs) | Tooling and notes for developing for Symbian without a museum of old PCs. |
 
-## Beta - I'm still learning and the software here is still in early stages. [If you join our Telegram group, you can be notified when the software is ready](https://link.inled.es/telegram)
